@@ -20,7 +20,7 @@ full stack developer
 I am a passionate full stack developer who focuses on writing clean, maintainable code and building professional, user-friendly designs. I enjoy turning ideas into real-world web applications using modern frontend and backend technologies.
 
 * 🌍  I'm based in india
-* 🖥️  See my portfolio at [Here](http://jpraveencharles.netlify.app)
+* 🖥️  See my portfolio at [Here](http://praveen-charles-portfolio.netlify.app)
 * ✉️  You can contact me at [praveencharles2806@gmail.com](mailto:praveencharles2806@gmail.com)
 * 🧠  I'm currently learning AI Full Stack
 * 👥  I'm looking to collaborate on Real world projects
